@@ -35,7 +35,7 @@ nav:
           - "Service methods - overview": "api/service/index.md"
           - "Check Whatsapp availability": "api/service/check-whatsapp.md"
       - "Rate limiter": "api/rate-limiter.md"
-  - "Wazzup":
+  - "Wazzup-compatible API":
       - "Overview": "wazzup/index.md"
       - "Authentication": "wazzup/authentication.md"
       - "Channels":

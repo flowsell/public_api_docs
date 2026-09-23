@@ -34,7 +34,7 @@ In this documentation you will find information about working with the API of ou
         - [Service methods - overview](api/service/index.md) - General information about service methods.
         - [Check Whatsapp availability](api/service/check-whatsapp.md) - Instructions for checking WhatsApp availability.
     - [Rate limiter](api/rate-limiter.md) - Information about API request rate limiting.
-- ## Wazzup
+- ## Wazzup-compatible API
     - [Overview](wazzup/index.md) - General information about our Wazzup-compatible API.
     - [Authentication](wazzup/authentication.md) - How to authenticate your requests.
     - Channels

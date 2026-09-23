@@ -1,4 +1,4 @@
-# Wazzup
+# Wazzup-compatible API
 
 This section documents Flow's Wazzup-compatible API: a set of endpoints and a webhook payload format
 that mirror Wazzup24's own public API contract. If your integration already talks to Wazzup24, you can
