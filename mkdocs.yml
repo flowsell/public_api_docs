@@ -35,6 +35,25 @@ nav:
           - "Service methods - overview": "api/service/index.md"
           - "Check Whatsapp availability": "api/service/check-whatsapp.md"
       - "Rate limiter": "api/rate-limiter.md"
+  - "Wazzup":
+      - "Overview": "wazzup/index.md"
+      - "Authentication": "wazzup/authentication.md"
+      - "Channels":
+          - "Get channels": "wazzup/channels/get-channels.md"
+      - "Sending":
+          - "Send message": "wazzup/sending/send-message.md"
+          - "Error codes": "wazzup/sending/error-codes.md"
+      - "Templates":
+          - "Get WhatsApp templates": "wazzup/templates/get-templates.md"
+      - "Webhooks":
+          - "Webhooks - overview": "wazzup/webhooks/index.md"
+          - "Get webhook config": "wazzup/webhooks/get-config.md"
+          - "Set webhook config": "wazzup/webhooks/set-config.md"
+          - "Incoming webhook format": "wazzup/webhooks/incoming-format.md"
+      - "Users":
+          - "Get user": "wazzup/users/get-user.md"
+          - "Upsert users": "wazzup/users/upsert-users.md"
+      - "Chat iframe": "wazzup/iframe.md"
   - "Partners":
       - "Partners - overview": "partners/index.md"
       - "Create instance": "partners/instance-creation.md"

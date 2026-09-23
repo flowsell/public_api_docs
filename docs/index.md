@@ -34,6 +34,25 @@ In this documentation you will find information about working with the API of ou
         - [Service methods - overview](api/service/index.md) - General information about service methods.
         - [Check Whatsapp availability](api/service/check-whatsapp.md) - Instructions for checking WhatsApp availability.
     - [Rate limiter](api/rate-limiter.md) - Information about API request rate limiting.
+- ## Wazzup
+    - [Overview](wazzup/index.md) - General information about our Wazzup-compatible API.
+    - [Authentication](wazzup/authentication.md) - How to authenticate your requests.
+    - Channels
+        - [Get channels](wazzup/channels/get-channels.md) - Instructions for listing your connected channels.
+    - Sending
+        - [Send message](wazzup/sending/send-message.md) - Instructions for sending text, media, or template messages.
+        - [Error codes](wazzup/sending/error-codes.md) - Error codes returned by write endpoints.
+    - Templates
+        - [Get WhatsApp templates](wazzup/templates/get-templates.md) - Instructions for listing your WABA templates.
+    - Webhooks
+        - [Webhooks - overview](wazzup/webhooks/index.md) - How Flow delivers events to your server.
+        - [Get webhook config](wazzup/webhooks/get-config.md) - Instructions for reading your webhook configuration.
+        - [Set webhook config](wazzup/webhooks/set-config.md) - Instructions for registering your webhook URL.
+        - [Incoming webhook format](wazzup/webhooks/incoming-format.md) - The payload format delivered to your webhook URL.
+    - Users
+        - [Get user](wazzup/users/get-user.md) - Instructions for looking up a synced employee.
+        - [Upsert users](wazzup/users/upsert-users.md) - Instructions for creating/updating your employee list.
+    - [Chat iframe](wazzup/iframe.md) - Instructions for getting an embeddable chat inbox URL.
 - ## Partners
     - [Partners - overview](partners/index.md) - General information for partners.
     - [Create instance](partners/instance-creation.md) - Instructions for creating an instance.
