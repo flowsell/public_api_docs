@@ -53,6 +53,22 @@ In this documentation you will find information about working with the API of ou
         - [Get user](wazzup/users/get-user.md) - Instructions for looking up a synced employee.
         - [Upsert users](wazzup/users/upsert-users.md) - Instructions for creating/updating your employee list.
     - [Chat iframe](wazzup/iframe.md) - Instructions for getting an embeddable chat inbox URL.
+- ## WABA API
+    - [Overview](waba/index.md) - General information about the WABA public API.
+    - [Authentication](waba/authentication.md) - How to get your idInstance and apiTokenInstance.
+    - [Errors](waba/errors.md) - The common error response shape and status codes.
+    - Sending
+        - [Send message by template](waba/sending/send-message.md) - Instructions for sending an approved WABA template.
+    - Templates
+        - [Get templates](waba/templates/get-templates.md) - Instructions for listing your WABA templates.
+    - Chatbots
+        - [Get conversation chains](waba/chatbots/get-chains.md) - Instructions for listing your chatbot flows.
+        - [Start conversation chain](waba/chatbots/start-chain.md) - Instructions for starting a chatbot flow for a contact.
+    - Webhooks
+        - [Webhooks - overview](waba/webhooks/index.md) - How Flow delivers events to your server.
+        - [Get webhook config](waba/webhooks/get-config.md) - Instructions for reading your webhook configuration.
+        - [Set webhook config](waba/webhooks/set-config.md) - Instructions for registering your webhook URL.
+        - [Incoming webhook format](waba/webhooks/incoming-format.md) - The payload format delivered to your webhook URL.
 - ## Partners
     - [Partners - overview](partners/index.md) - General information for partners.
     - [Create instance](partners/instance-creation.md) - Instructions for creating an instance.

@@ -54,6 +54,22 @@ nav:
           - "Get user": "wazzup/users/get-user.md"
           - "Upsert users": "wazzup/users/upsert-users.md"
       - "Chat iframe": "wazzup/iframe.md"
+  - "WABA API":
+      - "Overview": "waba/index.md"
+      - "Authentication": "waba/authentication.md"
+      - "Errors": "waba/errors.md"
+      - "Sending":
+          - "Send message by template": "waba/sending/send-message.md"
+      - "Templates":
+          - "Get templates": "waba/templates/get-templates.md"
+      - "Chatbots":
+          - "Get conversation chains": "waba/chatbots/get-chains.md"
+          - "Start conversation chain": "waba/chatbots/start-chain.md"
+      - "Webhooks":
+          - "Webhooks - overview": "waba/webhooks/index.md"
+          - "Get webhook config": "waba/webhooks/get-config.md"
+          - "Set webhook config": "waba/webhooks/set-config.md"
+          - "Incoming webhook format": "waba/webhooks/incoming-format.md"
   - "Partners":
       - "Partners - overview": "partners/index.md"
       - "Create instance": "partners/instance-creation.md"
