@@ -16,7 +16,8 @@ nav:
       - "Sending":
           - "Sending - overview": "api/sending/index.md"
           - "Send text": "api/sending/text.md"
-          - "Send image via URL": "api/sending/image.md"
+          - "Send file via URL": "api/sending/image.md"
+          - "Send file by upload": "api/sending/file-upload.md"
       - "Receiving":
           - "Receiving - overview": "api/receiving/index.md"
           - "Incoming notification format":
